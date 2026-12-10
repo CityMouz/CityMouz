@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hello My Name is Joseph ,
 
-<!--
-**CityMouz/CityMouz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am primarily a UI and UX designer. I design Websites, User Interfaces, Dashboards and also work on branding and identity.
 
-Here are some ideas to get you started:
+I work with Figma Primarily but have also have experience with canva.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I specialize in minimalism and clarity.
+
+## I also code.
+
+I work with Languages such as
+#### Typescript and Rust.
+
+I make use of frameworks like svelte with svelte-kit and react with Next.js to build frontend web applications.
+
+## Fun Facts about Me.
+- I play Chess (1703 on lichess).
+- I also write poetry, essays and stories on my substack.
+- I enjoy art and graphics design.
+
+## Want to reach out
+- Instagram: @citymouz
+- Discord: @citymouz
